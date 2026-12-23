@@ -46,7 +46,7 @@ jobs:
 
       - name: Build APK
         working-directory: project
-        run: gradle --no-daemon :app:assembleDebug
+        run: gradle --no-daemon -Pandroid.useAndroidX=true -Pandroid.
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
